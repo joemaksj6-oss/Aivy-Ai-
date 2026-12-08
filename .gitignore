@@ -1,0 +1,16 @@
+.env
+.streamlit/secrets.toml
+__pycache__/
+*.py[cod]
+.pytest_cache/
+data/*.db
+storage/uploads/*
+storage/images/*
+storage/videos/*
+storage/audio/*
+!storage/uploads/.gitkeep
+!storage/images/.gitkeep
+!storage/videos/.gitkeep
+!storage/audio/.gitkeep
+.venv/
+venv/
